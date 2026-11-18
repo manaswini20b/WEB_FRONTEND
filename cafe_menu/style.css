@@ -1,0 +1,117 @@
+body{
+            padding:0px;
+            margin:0px;
+        }
+        .header{
+            background-color:#38251b;
+            color:white;
+            padding:20px;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            
+        }
+        .h1{
+            font-weight:bold;
+            font-size:25px;
+            color:#e5b66f;
+
+        }
+        .h2{
+            word-spacing: 20px;
+            font-size: 18px;
+            align-items: center;
+        }
+        .banner{
+            background-color:#65432d;
+            padding:30px;
+            display:flex;
+            flex-direction: column;
+            align-items: center;
+            gap:10px;
+        }
+        .b1{
+            color:white;
+            font-weight:bold;
+            font-size:28px;
+            word-spacing: 5px;
+        }
+        .b2{
+            color:#e5b66f;
+            font-weight:bold;
+        }
+        .section{
+            background-color: #f8f1e7;
+            padding: 70px;
+        }
+        .info{
+            font-size:25px;
+            font-weight:bold;
+            text-align:center;
+            color:balck;
+            padding:30px;
+            font-style:arial;
+        }
+        .menu{
+            display:flex;
+            flex-direction:row;
+            justify-content: space-between  ;
+            gap:10px;
+            padding:20px;
+            margin-right:200px;
+            margin-left:200px;
+            
+        }
+        .m1{
+            border:1px solid white;
+            padding:30px;
+            background-color: white;
+            text-align:center;
+            box-shadow:0 4px 12px rgba(0, 0, 0, 0.1);
+            height:40px;
+            margin-bottom:20px;
+           display:flex;
+           flex-direction: column;
+           gap:15px;  
+           width:200px;
+           height:90px;
+        }
+        .s1{
+            font-weight:bold;
+            font-size:20px;
+
+        }
+        .s2{
+            font-size:15px;
+            color:black;
+        }
+        .s3{
+            color:#65432d;
+            font-weight:bold;
+            font-size:20px;
+        }
+        .offer{
+            display:flex;
+            flex-direction:column;
+            padding:30px;
+            text-align:center;
+            gap:10px;
+            background-color:#f2c98b;
+            margin-left:100px;
+            margin-right:100px;
+            border-radius:10px;
+        }
+        .o1{
+            font-weight:bold;
+            font-size:25px;
+            color:#65432d;
+        }
+        .footer{
+            background-color: #38251b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-style:arial;
+            font-size:20px;
+            
+        }
