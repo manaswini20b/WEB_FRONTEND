@@ -42,21 +42,22 @@ body{
         }
         .section{
             background-color: #f8f1e7;
-            padding: 70px;
+            padding: 25px;
+            
         }
         .info{
             font-size:25px;
             font-weight:bold;
             text-align:center;
             color:balck;
-            padding:30px;
+            padding:20px;
             font-style:arial;
+            margin-bottom: 20px;;
         }
         .menu{
             display:flex;
             flex-direction:row;
-            justify-content: space-between  ;
-            gap:10px;
+            gap:40px;
             padding:20px;
             margin-right:200px;
             margin-left:200px;
@@ -74,7 +75,8 @@ body{
            flex-direction: column;
            gap:15px;  
            width:200px;
-           height:90px;
+           height:200px;
+           border-radius: 10px;
         }
         .s1{
             font-weight:bold;
@@ -114,4 +116,7 @@ body{
             font-style:arial;
             font-size:20px;
             
+        }
+        .emoji{
+            font-size:65px;
         }
