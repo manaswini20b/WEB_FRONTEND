@@ -1,0 +1,136 @@
+body{
+    margin:0px;
+    padding:0px;
+    background-color: #EAF6FF;
+    font-family: Arial;
+}
+header{
+    background-color: #0B4F71;
+    color:white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:0px 15px;
+    
+}
+.logo{
+    color: #FFD166;
+    padding-left: 20px;
+}
+nav{
+    display:flex;
+    flex-direction:row;
+    gap:22px;
+}
+.s1{
+    background-color: #72C7E7;
+    display:flex;
+    flex-direction:column;
+    color:white;
+    align-items:center;
+    text-align: center;
+    padding: 40px 10px;
+}
+.p1{
+    letter-spacing: 5px;
+}
+.h1{
+    font-size:50px;
+    
+}
+.p2{
+    color:black;
+    line-height:30px;
+}
+.button{
+    padding:15px;
+    font-weight: bold;
+    color:black;
+    background-color: #FFD166;
+    border-radius: 20px;
+    border:1px solid black;
+    width:150px;  
+}
+.h2 ,.p2{
+    color:#0B4F71;
+    text-align:center;
+    
+}
+.div{
+    width:80%;
+    margin:0px auto;
+    display:flex;
+    flex-direction:row;
+    gap:25px;
+    text-align:center;
+   
+}
+.card{
+    border:1px solid #FFD166;
+    padding:10px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    box-shadow: 0px 0px 10px #D69E00;
+    height:300px;
+    width:240px;
+}
+.head{
+    color:#D69E00;
+    font-size:35px;
+}
+.s3{
+    background-color: #0B4F71;
+    padding:20px;
+    margin:50px 20px;
+    text-align:center;
+    margin:40px 90px;
+    border-radius: 20px;
+
+    
+
+    
+}
+.dis{
+    color:white;
+}
+.div1{
+    display:flex;
+    flex-direction:row;
+    align-items: center;;
+    gap:50px;
+    justify-content: space-between;
+   
+    
+}
+.d1{
+    text-align: center;
+
+}
+.head1{
+    font-size:25px;
+    color:#D69E00
+}
+.d2{
+    display: flex;
+    flex-direction: row;
+    margin-left:200px;
+    padding:50px;
+    gap:30px;
+    
+    
+}
+.art{
+    width:250px;
+    height:250px;
+    border: 1px solid #72C7E7;
+    box-shadow: 0px 0px 10px #72C7E7;
+    padding:10px;
+    text-align: center;
+    border-radius: 20px;;
+}
+footer{
+    background-color: #0B4F71;
+    padding:20px;
+    text-align: center;
+
+}
