@@ -1,0 +1,51 @@
+body{
+    margin:0px;
+    padding:0px;
+    background-color: #f4f6f8;
+}
+
+header{
+    background-color: #1f2937;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+main{
+    width:80%;
+    margin:auto;
+}
+.roadmap{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top:40px;
+    margin-bottom:20px;
+    
+   
+    
+}
+.card{
+    background-color: white;
+    padding:25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    margin-top:20px;
+    padding-right:300px;
+}
+footer{
+    background-color: #1f2937;
+    text-align: center;
+    color:white;
+    padding:20px;
+}
+.roadmap fieldset {
+    background-color: white;
+    padding:10px ;
+    padding-right:350px;
+}
+span{
+    font-weight: bold;
+    
+}
+
+   
