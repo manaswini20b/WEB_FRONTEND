@@ -1,0 +1,82 @@
+body{
+    padding:0px;
+    margin:0px;
+    background-color: #DBEAFE;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+form{
+    background-color: aliceblue;
+    width: 350px;
+    padding:32px;
+    line-height:30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+
+}
+.form-title{
+    font-size:35px;
+    color:#2563EB;;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding:5px;
+    text-align: center;
+    line-height: 40px;
+}
+.form-field{
+    
+    text-align: left;
+    margin-bottom: 20px;
+}
+.sid,.sname,.sage,.semail {
+    padding:10px;
+    width:100%;
+    box-sizing: border-box;
+
+}
+.sname,.semail,.sage{
+    border:1px solid red;
+    border-left:3px solid red;
+    border-radius: 3px;
+}
+label{
+    font-weight: bold;
+    font-size:17px;
+}
+.sname:focus,
+.semail:focus,
+.sage:focus {
+    outline:none;
+  border: 2px solid red;
+  border-left: 5px solid red;
+  
+}
+#scheck:checked + .terms{
+    color:green;
+}
+.btn{
+    width:100%;
+    border:none;
+    padding:10px;
+    background-color: #2563EB;
+    color:white;
+    border-radius: 5px;
+    font-size: 17px;
+}
+.sid{
+    background-color: lightgray;
+    border:1px solid black;
+    font-size: 15px;
+    border-radius: 3px;
+}
+.btn:hover{
+    background-color: green;
+}
+span{
+    display: block;
+    text-align: center;
+}
+
+

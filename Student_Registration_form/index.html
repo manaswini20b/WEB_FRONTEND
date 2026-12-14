@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student-registration-form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <div class="form-title">Student Registration <br><span>Form</span></div>
+        <div class="form-field">
+            <label for="sid">Student ID</label>
+            <div>
+                <input type="text" name="sid" value="STD2026001" readonly class="sid">
+            </div>
+
+        </div>
+        <div class="form-field">
+            <label for="sname">Full Name</label>
+            <div>
+                <input type="text" placeholder="Enter Full Name" name="sname" class="sname" required>
+            </div>
+
+        </div>
+        <div class="form-field">
+            <label for="semail">Enter Email</label>
+            <div>
+                <input type="text" placeholder="Enter Email" name="semail" class="semail" required>
+            </div>
+
+        </div>
+        <div class="form-field">
+            <label for="sage">Age</label>
+            <div>
+                <input type="number" placeholder="Enter Age" name="sage" class="sage" required>
+            </div>
+
+        </div>
+        <div class="form-field">
+            <input type="checkbox" name="scheck" id="scheck">
+            <label for="scheck" class="terms">I Accept Terms & Conditions</label>
+        </div>
+        <div>
+            <button class="btn">Register</button>
+        </div>
+    </form>
+    
+</body>
+</html>
